@@ -1,13 +1,9 @@
 import React from 'react'
-import { useParams } from 'react-router-dom'
 
-const AboutDetail = () => {
-
-    const { id } = useParams()
-
+const About = () => {
     return (
-        <div>{id}번의 AboutDetail페이지</div>
+        <div>About</div>
     )
 }
 
-export default AboutDetail
+export default About
